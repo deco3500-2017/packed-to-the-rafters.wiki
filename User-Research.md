@@ -3,7 +3,7 @@
 
 ## Testing Agenda
 
-The purpose of gathering research from individuals within our target audience is to gather an in-depth idea of what features users need from the travel app. Questions that will be asked centre around what difficulties participants faced when travelling and the solutions they used to remedy these struggles. 
+The purpose of gathering research from individuals within our target audience is to gather an in-depth idea of what features users need from the Travel Pack. Questions that will be asked centre around what difficulties participants faced when travelling and the solutions they used to remedy these struggles. 
 
 The testing method utilised will be a simple in-situ interview style. This method will be the most effective as it will allow participants to elaborate on their answers and also allow the interviewer to ask further questions based on responses. For participants that are unable to be interviewed in person (for example: if they are currently overseas, too busy to meet, etc.), a chat system will be utilised to imitate the interview style. If a chat system is not feasible, all of the questions will be sent to the participant via email. As email responses can be quite slow, sending all of the questions will allow data to be quickly gathered. 
 
@@ -11,14 +11,13 @@ The testing method utilised will be a simple in-situ interview style. This metho
 `20`
 
 ### Types of users our research will be targeting:
-* Mid term travellers (3+ months)
+* Mid term travellers (2-3+ months)
 * People that have travelled internationally
 * People that have travelled domestically
 * People on exchange
 * Hostels 
    * Occupants
    * Staff
-
 
 ## Testing Procedure:
 
@@ -44,6 +43,7 @@ Explain to the participant that they are participating in this testing activity 
    * What were the difficulties you faced when making friends while travelling?
    * What kind of people would you have liked to meet?
    * What stopped you from meeting more people?
+   * Any further comments?
 * Based on the response for each question, the participant will be prompted to elaborate further, or an impromptu question will be asked by the interviewer. Any impromptu questions asked will be recorded.
 
 ### Closing:
