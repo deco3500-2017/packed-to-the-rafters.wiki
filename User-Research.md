@@ -1,7 +1,52 @@
-Types of users our research will be targeting:
-* 
-* 
+## Sprint
+`1`
 
-Questions that will be given to potential users:
-* 
-* 
+## Testing Agenda
+
+The purpose of gathering research from individuals within our target audience is to gather an in-depth idea of what features users need from the travel app. Questions that will be asked centre around what difficulties participants faced when travelling and the solutions they used to remedy these struggles. 
+
+The testing method utilised will be a simple in-situ interview style. This method will be the most effective as it will allow participants to elaborate on their answers and also allow the interviewer to ask further questions based on responses. For participants that are unable to be interviewed in person (for example: if they are currently overseas, too busy to meet, etc.), a chat system will be utilised to imitate the interview style. If a chat system is not feasible, all of the questions will be sent to the participant via email. As email responses can be quite slow, sending all of the questions will allow data to be quickly gathered. 
+
+### Number of users we are aiming for:
+`20`
+
+### Types of users our research will be targeting:
+* Mid term travellers (3+ months)
+* People that have travelled internationally
+* People that have travelled domestically
+* People on exchange
+* Hostels 
+   * Occupants
+   * Staff
+
+
+## Testing Procedure:
+
+### Preparation:
+In order to eliminate any delays, all questions will be displayed on the interviewer’s laptop screen prior to the interview
+The google doc containing user testing data will be opened prior to the interview to document responses
+
+### Introduction:
+The participant will be greeted and told the concept of Travel Pack and the purpose of this user testing
+Explain to the participant that they are participating in this testing activity for educational and private purposes only, and that they are able to withdraw at any time if they wish
+
+### Process:
+* Interview - the following questions will be asked to the testing participant. 
+   * Where have you travelled/been travelling?
+   * Were you travelling alone? With a friend?
+   * What struggles did you face when travelling? (E.g. language barriers or getting lost)
+   * What were the solutions you used to deal with those struggles?
+   * How did you find out information about the area/places to go?
+   * What was the one thing you wish you had known when you were travelling in order to do/find things?
+   * What was the one item you wish you had possessed when you were travelling in order to do/find things?
+   * If given the opportunity, would you have been interesting in meeting other people travelling within the area?
+   * Did you meet other travellers while travelling? - where did you meet them?
+   * What were the difficulties you faced when making friends while travelling?
+   * What kind of people would you have liked to meet?
+   * What stopped you from meeting more people?
+* Based on the response for each question, the participant will be prompted to elaborate further, or an impromptu question will be asked by the interviewer. Any impromptu questions asked will be recorded.
+
+### Closing:
+* Thank the participant for their time
+* Reiterate that their data is confidential
+* Tell them that they are free to leave
