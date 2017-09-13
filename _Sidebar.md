@@ -9,5 +9,5 @@
 ## Sprint 2
 
 ### [User Research](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/User-Research)
-### Very Basic Wireframes 
+### [Base Wireframes](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Wireframes)
 ### Mockups - First Iteration
