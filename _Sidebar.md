@@ -1,0 +1,7 @@
+## The Team
+
+## Sprint 1
+
+### [Personas](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Personas)
+### [User Research](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/User-Research)
+### Mockups - First Iteration
