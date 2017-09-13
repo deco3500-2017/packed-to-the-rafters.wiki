@@ -9,6 +9,7 @@ Various research has been conducted on several "travel app" competitors. The fol
 ## Grouper
 "Grouper diffuses the awkwardness of a first date by setting up groups of friends with one another. You anonymously choose friends-of-friends to meet, and when you both pick 'yes' (like Tinder), the app plans a 'grouper' for you, which is drinks with your friends and theirs."
 
-## Backpackr - `https://backpackr.org/`
+## Backpackr
 
+`https://backpackr.org/`
 Backpackr's an online community that allows you to browse other travellers, their interests and where they're travelling. 
