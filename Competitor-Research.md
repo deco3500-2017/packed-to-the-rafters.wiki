@@ -5,4 +5,5 @@ Various research has been conducted on several "travel app" competitors. All of 
 ![Partywithalocal](https://static.businessinsider.com/image/5602dcd1bd86ef21008bc7ed-1200/image.jpg)
 "Party with a Local connects travellers to locals and expats nearby who -- you guessed it -- want to party. You can even check their profiles and reviews. This app makes it easy to know which random strangers around you are actually open to grabbing a drink with a tourist."
 
-##
+## Grouper
+Grouper diffuses the awkwardness of a first date by setting up groups of friends with one another. You anonymously choose friends-of-friends to meet, and when you both pick 'yes' (like Tinder), the app plans a 'grouper' for you, which is drinks with your friends and theirs.
