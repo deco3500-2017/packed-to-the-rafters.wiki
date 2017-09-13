@@ -12,6 +12,7 @@ The testing method utilised will be a simple in-situ interview style. This metho
 
 ### Types of users our research will be targeting:
 * Mid term travellers (2-3+ months)
+* Age groups 18-30
 * People that have travelled internationally
 * People that have travelled domestically
 * People on exchange
