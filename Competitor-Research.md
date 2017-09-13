@@ -12,4 +12,10 @@ Various research has been conducted on several "travel app" competitors. The fol
 ## Backpackr
 
 `https://backpackr.org/`
-Backpackr's an online community that allows you to browse other travellers, their interests and where they're travelling. 
+Backpackr's an online community that allows you to browse other travellers, their interests and where they're travelling.
+
+***
+## How our app differs
+* Travel Pack isn't dating focused like Grouper
+* Party With A Local focuses on partying only - our app provides more types of events
+* Backpackr is more "ahead of time" (you input a date and location before travelling and it tells you who will be travelling in the area at that time). Travel Pack is more "in the moment" and based on geolocation, so you have to be in the location to see surrounding events and people.
