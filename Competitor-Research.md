@@ -1,0 +1,8 @@
+# Researching existing apps
+Various research has been conducted on several "travel app" competitors. All of the following text and images have been documented from the following website: `http://bit.ly/2xjNJyO`
+
+## Party with a Local
+![Partywithalocal](https://static.businessinsider.com/image/5602dcd1bd86ef21008bc7ed-1200/image.jpg)
+"Party with a Local connects travellers to locals and expats nearby who -- you guessed it -- want to party. You can even check their profiles and reviews. This app makes it easy to know which random strangers around you are actually open to grabbing a drink with a tourist."
+
+##
