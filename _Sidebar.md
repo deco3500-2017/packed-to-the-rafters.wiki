@@ -10,4 +10,4 @@
 
 ### [User Research](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/User-Research)
 ### [Base Wireframes](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Wireframes)
-### Mockups - First Iteration
+### [Mockups - First Iteration](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Initial-Mockups)
