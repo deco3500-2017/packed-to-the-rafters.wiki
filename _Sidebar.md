@@ -12,6 +12,7 @@
 
 ### [Meeting 2-1](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-2-1)
 ### [User Research](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/User-Research)
+### [Research Papers](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Research-Papers)
 ### [Base Wireframes](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Wireframes)
 ### [Mockups - First Iteration](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Initial-Mockups)
 ### [Meeting 2-2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-2-2)
