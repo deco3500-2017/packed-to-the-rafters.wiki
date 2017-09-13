@@ -50,3 +50,19 @@ Explain to the participant that they are participating in this testing activity 
 * Thank the participant for their time
 * Reiterate that their data is confidential
 * Tell them that they are free to leave
+
+### Evaluation
+- Travellers wish they had a universal sim card
+- Language barriers were the primary issue within all of our testing participants
+    - This affected how they met people
+- For our younger participants, it's a lot easier for them to approach some one in a bar or club
+- We found that people tended to be more interesting people with the same attitudes and personalities as them
+- Males wanted to meet more females
+- One thing to note: A participant said the one thing they wish they knew before travelling was: 
+    - "If you are alone at times, you can feel lonely, especially being in a place that is temporary. I also wished that I researched a little bit more, rather than leaving to things last minute."
+- We found that a lot of people who had travelled overseas for a decent amount of time were generally outgoing
+- One participant said that they wish they could see recommendations of what to bring to certain areas (e.g. sunscreen, different clothing, etc.)
+- Most backpackers got their information by word of mouth
+- Participants wanted to meet people of the same age
+
+#### Raw data can be found at: `https://drive.google.com/open?id=1YSHNwKXGdDZFISRUnQrZzpbob4eEjMKwlPJkcUUSBPQ`
