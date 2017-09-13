@@ -1,4 +1,5 @@
 ## The Team
+### [Team Details](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Details)
 
 ## Sprint 1
 
