@@ -4,22 +4,21 @@
 <h1>Example Events</h1>
 
 <h2>Open Air Cinemas:</h2> 
-**Time:** From October 6 to November 19 from 5:00PM - 11:45PM
-**Location:** The Arbour, South Brisbane, Queensland 4101
+<b>Time:</b> From October 6 to November 19 from 5:00PM - 11:45PM
+<b>Location:</b> The Arbour, South Brisbane, Queensland 4101
 Food, movies and great company: what more could you want? If you’re short of company, ‘Doggy Dates’ will give visitors the chance to pat a pooch during the movie, with all proceeds going to support the RSPCA.
 
 <h2>Oktoberfest: </h2>
-**Times:** 6 Oct, 2017 4:00PM - 7 Oct, 2017 12:00AM; 7 Oct, 2017 11:00AM - 8 Oct, 2017 12:00AM; 8 Oct, 2017 11:00AM - 8 Oct, 2017 8:00PM; 13 Oct, 2017 4:00PM - 14 Oct, 2017 12:00AM; 14 Oct, 2017 11:00AM - 15 Oct, 2017 12:00AM; 15 Oct, 2017 11:00AM - 15 Oct, 2017 8:00PM
-**Location:** Brisbane Showgrounds
+<b>Times:</b> 6 Oct, 2017 4:00PM - 7 Oct, 2017 12:00AM; 7 Oct, 2017 11:00AM - 8 Oct, 2017 12:00AM; 8 Oct, 2017 11:00AM - 8 Oct, 2017 8:00PM; 13 Oct, 2017 4:00PM - 14 Oct, 2017 12:00AM; 14 Oct, 2017 11:00AM - 15 Oct, 2017 12:00AM; 15 Oct, 2017 11:00AM - 15 Oct, 2017 8:00PM
+<b>Location:</b> Brisbane Showgrounds
 It's time to don your dirndl and lederhosen and get ready to celebrate Australia's largest German festival when Oktoberfest Brisbane lands in 2017. 
 
 <h2>Live Music at the Emporium Hotel:</h2>
-**Time:** 14 Oct, 2017 6:30PM - 15 Oct, 2017 10:30AM
-**Location:** 1000 Ann Street, Fortitude Valley, 4006, Queensland, Australia
+<b>Time:</b> 14 Oct, 2017 6:30PM - 15 Oct, 2017 10:30AM
+<b>Location:</b> 1000 Ann Street, Fortitude Valley, 4006, Queensland, Australia
 A great way to meet new people in a place that is buzzing. Celebrate the weekend in Emporium Hotel style with live music every Saturday night in our award-winning Cocktail Bar. Select from our famous cocktail list and enjoy the smooth sounds, sure to relax get you in the mood for a great night.
 
 <h2>Full Moon Chakradance Circle: </h2>
-**Time:** 4 Nov, 2017 6:30PM - 4 Nov, 2017 9:00PM
-**Location:** 474 Ipswich Road, Annerley, 4103, Queensland, Australia
+<b>Time:</b> 4 Nov, 2017 6:30PM - 4 Nov, 2017 9:00PM
+<b>Location:</b> 474 Ipswich Road, Annerley, 4103, Queensland, Australia
 This event is a great way to meet others in a very social and free environment. Chakradance is a physical, emotional and spiritual form of movement meditation. This will allow you to try something different to connect, collaborate and create a strong community that you are apart of. 
-
