@@ -1,7 +1,6 @@
+<h1>Example Events</h1>
 <h4>Focus area: Brisbane </h4>
 <h4>Time Period: October - December</h4>
-
-<h1>Example Events</h1>
 
 <h2>Open Air Cinemas:</h2> 
 <p><b>Time:</b> From October 6 to November 19 from 5:00PM - 11:45PM </p>
