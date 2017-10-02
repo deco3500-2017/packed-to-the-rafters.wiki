@@ -27,7 +27,7 @@ Explain to the participant that they are participating in this testing activity 
    * Navigate to the 'create account' screen
    * Navigate back to the login screen and log in
    * Display the events in this area
-   * Choose an event and find the type and number of people attending
+   * Choose an event and find the price of the event
    * Access the event group chat
    * Navigate back to the event page
    * Display the surrounding wifi points
