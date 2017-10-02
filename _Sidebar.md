@@ -20,6 +20,8 @@
 ## Sprint 3
 `18/09`-`01/10`
 ### [Research and Selection of Content](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Research-and-selection-of-Content) 
+### [User Testing](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/User-Testing) 
+
 
 ## Sprint 4
 `02/10`-`15/10`
