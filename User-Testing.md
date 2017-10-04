@@ -41,5 +41,8 @@ Explain to the participant that they are participating in this testing activity 
 * Reiterate that their data is confidential
 * Tell them that they are free to leave
 
+### Results and Data
+The raw data from the user testing is being stored in a google doc. This can be viewed here: [Raw Data](https://docs.google.com/document/d/1gevHuBwKVStPWsqq7bq_6ShT6y6719A57rFnndWzrZg/edit?usp=sharing)
+
 ### Evaluation
 - 
