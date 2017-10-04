@@ -45,4 +45,10 @@ Explain to the participant that they are participating in this testing activity 
 The raw data from the user testing is being stored in a google doc. This can be viewed here: [Raw Data](https://docs.google.com/document/d/1gevHuBwKVStPWsqq7bq_6ShT6y6719A57rFnndWzrZg/edit?usp=sharing)
 
 ### Evaluation
-- 
+The raw data from the user testing was collated, reviewed and evaluated. 
+These evaluations found that a majority of the users were confused with where to find details of the events and the link to the group chat being unclear. With  4/6 users unable to find pricing of events and 3/6 finding the chat page by accident. Users suggested an individual page for each event to view details on them when clicked on in the map or the events page. There needs to be a different link to the chat and a clear reason/purpose stated for it.
+
+2/6 Users found it unclear on how to navigate back to the login screen from the signup screen. The 'x' in the top left corner was not obvious enough for users to see with the busy background. Suggestions were to have an 'Or sign in' option below the signup, which could take the user back to the login page, alternatively just make the 'x' more visible.
+
+All users liked the appearance of the application.
+
