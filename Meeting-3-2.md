@@ -24,7 +24,7 @@
 ### Individual Contributions This Sprint:
 * Researched different APIs that could be useful to our project
 * User tested the InVision prototype with two participants
-   * The primary observations and comments from users were that -- ?
+   * The primary observations and comments from users were that the event pages were difficult to navigate through. Also the logout feature isn't contained within the main page of the application.
 * Implemented the map API within the current web prototype
 
 ### Next Sprint:
