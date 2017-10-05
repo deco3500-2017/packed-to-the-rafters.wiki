@@ -3,10 +3,7 @@
 * Since the last meeting, everyone had performed their user testing 
 * Everyone was present
 * The team has began creating the web prototype; however, as we currently do not have a zone at the moment, the files will be HTML, CSS and JS. Once we obtain a zone, all HTML files will be converted over into PHP so that we are able to utilise the database and SQL
-* Below is a current screen capture of the web prototype, containing the base HTML and CSS for the nav and search bar and the map API
-
-[Imgur](https://i.imgur.com/lPMHm5y.gifv)
-
+* [Here](https://i.imgur.com/lPMHm5y.gifv) is a current screen capture of the web prototype, containing the base HTML and CSS for the nav and search bar and the map API
 * As a team we realised there are various issues with the overall flow of the events feature. Within the next week, a meeting will be held to flesh out the details and edge cases of creating an event, browsing events and navigating through the app
 * The tutors have advised us worry more about creating an application that covers all of the features we want to implement, rather than create one really precise feature. We will be taking this advice on board. 
 * By next practical (`11/10/17`), we should have our zone and AJAX functioning
