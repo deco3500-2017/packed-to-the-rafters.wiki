@@ -44,12 +44,12 @@
 ## Kirstyn
 ### Individual Contributions This Sprint:
 * User tested the InVision prototype with two participants
-   * The primary observations and comments from users were that -- ?
+   * The primary observations and comments from users were that they didn't understand the event group chat and what it was for?
 * Compiled everyone's user testing, evaluated the trends and documented the results within a wiki
 
 ### Next Sprint:
-* Working on creating the next InVision prototype 
-* Helping Dom with back end
+* Working on creating the next InVision prototype with the changes according to the feedback.
+* Helping Dom with back end of the online prototype. 
 
 ## Emily
 ### Individual Contributions This Sprint:
