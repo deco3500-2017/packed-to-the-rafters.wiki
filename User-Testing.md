@@ -46,9 +46,9 @@ The raw data from the user testing is being stored in a google doc. This can be 
 
 ### Evaluation
 The raw data from the user testing was collated, reviewed and evaluated. 
-These evaluations found that a majority of the users were confused with where to find details of the events and the link to the group chat being unclear. With  4/6 users unable to find pricing of events and 3/6 finding the chat page by accident. Users suggested an individual page for each event to view details on them when clicked on in the map or the events page. There needs to be a different link to the chat and a clear reason/purpose stated for it.
+These evaluations found that a majority of the users were confused with where to find details of the events. When details were found about the event, many users wished there to be more details on each individual event. Testing found that the current link to the group chat is unclear and clicking on an event on the map would be more appropriate to link to a details page. 5/8 users were unable to find the pricing of events with 4/8 users finding the chat page by accident when looking for pricing. Users suggested an individual page for each event to view the corresponding details, this page would open when the event is clicked on in the map or the events page. There needs to be a different link to the chat and a clear reason/purpose stated for it.
 
-2/6 Users found it unclear on how to navigate back to the login screen from the signup screen. The 'x' in the top left corner was not obvious enough for users to see with the busy background. Suggestions were to have an 'Or sign in' option below the signup, which could take the user back to the login page, alternatively just make the 'x' more visible.
+2/8 Users found it unclear on how to navigate back to the login screen from the signup screen. The 'x' in the top left corner was not obvious enough for users to see with the busy background. Suggestions were to have an 'Or sign in' option below the signup, which could take the user back to the login page, alternatively just make the 'x' more visible.
 
-All users liked the appearance of the application.
+All users liked the appearance of the application. Although suggestions were made to avoid the repeating of icons as it is confusing when the icons do not do the same thing. 
 
