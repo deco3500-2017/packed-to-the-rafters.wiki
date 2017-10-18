@@ -1,4 +1,5 @@
 <h1> Content </h1>
+Will be updated by 23rd October
 <h3>What is TravelPack?</h3>
 Travel Pack is a social mobile and computing app that aims to bring together travellers from around the globe. Travel Pack provides users with a platform that allows them to discover various local events, wifi hotspots and other individuals touring the area. 
 
