@@ -1,4 +1,4 @@
-Over the past week, the layouts for all pages within the web prototype have been created. [Here](https://imgur.com/a/rhNPD) is a screen capture of the current layout.
+Over the past week, the layouts for all pages within the web prototype have been created. [Here](https://imgur.com/a/313c0) is a screen capture of the current layout.
 
 * Currently, there is no **actual** functionality, i.e. searching, editing profile, creating events, etc.
 * All current images, data and descriptions are placeholders - layout was the priority, as these other elements can be easily replaced later on
