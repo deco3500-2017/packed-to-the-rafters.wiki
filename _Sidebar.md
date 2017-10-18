@@ -29,9 +29,10 @@
 ### [Meeting 4-1 + New App Flow](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-4-1---New-app-flow)
 ### [Web Prototype and Progress](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Web-Prototype-Progress)
 ### [Invision Prototype- Iteration 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Invision-Prototype---Iteration-2)
+### [Poster Content and Design](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Poster-Content-and-Design)
 ### [Contributions + Meeting 4-2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Contributions---Meeting-4-2)
 
 ## Sprint 5
 `16/10`-`22-10`
-### [Poster Content and Design](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Poster-Content-and-Design)
+
 
