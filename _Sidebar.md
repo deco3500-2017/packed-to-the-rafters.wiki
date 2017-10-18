@@ -27,6 +27,7 @@
 ## Sprint 4
 `02/10`-`15/10`
 ### [Meeting 4-1 + New App Flow](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-4-1---New-app-flow)
+### [Web Prototype and Progress](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Web-Prototype-Progress)
 
 ## Sprint 5
 `16/10`-`22-10`
