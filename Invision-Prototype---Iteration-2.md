@@ -2,7 +2,7 @@ A second iteration of the Invision prototype has been created. This iteration in
 
 The prototype can be viewed [here](https://invis.io/QUE09R6NC)
 
-##What has been changed
+## What has been changed
 * Details page for events has been added in
 * New colour scheme
 * Make link to event chat more obvious. 
