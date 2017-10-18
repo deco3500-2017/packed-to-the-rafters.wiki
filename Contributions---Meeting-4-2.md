@@ -7,7 +7,7 @@
 * And a second InVision prototype was made by Kirstyn to double check that the changes that were made were appropriate --> that can be found [here](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Invision-Prototype---Iteration-2)
 * The first very rough iteration of the poster was made:
 
-![Poster](https://imgur.com/a/vIK2W)
+![Poster](https://imgur.com/Uu2yOyb)
 
 * Now everyone's just working to have all of the stuff done by the exhibition
 * The whole team will also meet over the weekend to assist Chris in the production of the promo video
