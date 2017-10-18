@@ -5,9 +5,7 @@
 * As a team we had decided to use LocalStorage for certain elements; however, it's proven to be somewhat troublesome and we may just be converting back to a local server or zone
 * The second round of mockups were created by Chris in accordance to feedback --> they can be found [here](https://drive.google.com/open?id=0B_myfXbVQkWMRGV0UENrRUlVbGc)
 * And a second InVision prototype was made by Kirstyn to double check that the changes that were made were appropriate --> that can be found [here](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Invision-Prototype---Iteration-2)
-* The first very rough iteration of the poster was made:
-
-![Poster](https://imgur.com/Uu2yOyb)
+* The first very rough iteration of the poster was made --> Can be seen [here](https://imgur.com/Uu2yOyb)
 
 * Now everyone's just working to have all of the stuff done by the exhibition
 * The whole team will also meet over the weekend to assist Chris in the production of the promo video
