@@ -32,6 +32,3 @@
 ## Sprint 5
 `16/10`-`22-10`
 ### [Poster Content and Design](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Poster-Content-and-Design)
-
-## Sprint 6
-`23/10`-`27/10`
