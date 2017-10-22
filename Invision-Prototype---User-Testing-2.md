@@ -7,7 +7,7 @@ The user testing agenda and procedure used for this user testing is the same as 
 Although only 5 users were tested in this iteration.
 
 ## Raw Data and Results
-The raw data and results from the user testing can be found here
+The raw data and results from the user testing can be found [here](https://docs.google.com/document/d/1DkmNc-D5mQlfIRbdh3myzgKTIFojPRT3CWeqCYATktY/edit?usp=sharing)
 
 ## Evaluation
 
