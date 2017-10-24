@@ -21,21 +21,22 @@
 `18/09`-`01/10`
 ### [Research and Selection of Content](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Research-and-selection-of-Content) 
 ### [User Testing](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/User-Testing) 
-### [Meeting 3-1](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-3-1)
-### [Contributions + Meeting 3-2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-3-2)
+### [Sprint 3, Meeting 1](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-3-1)
+### [Contributions + Sprint 3, Meeting 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-3-2)
 
 ## Sprint 4
 `02/10`-`15/10`
-### [Meeting 4-1 + New App Flow](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-4-1---New-app-flow)
+### [Sprint 4, Meeting 1 + New App Flow](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-4-1---New-app-flow)
 ### [Web Prototype and Progress](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Web-Prototype-Progress)
 ### [Invision Prototype- Iteration 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Invision-Prototype---Iteration-2)
 ### [Poster Content and Design](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Poster-Content-and-Design)
-### [Contributions + Meeting 4-2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Contributions---Meeting-4-2)
+### [Contributions + Sprint 4, Meeting 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Contributions---Meeting-4-2)
 
 ## Sprint 5
 `16/10`-`22-10`
 ### [Web Prototype Progress 2.0](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Web-Prototype-Progress-2.0)
 ### [Invision Prototype- User Testing 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Invision-Prototype---User-Testing-2)
 ### [Web Prototype Progress 3.0](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Web-Prototype-Progress-3.0)
-### [Meeting 5-1 + Filming]()
+### [Sprint 5 / Meeting 1](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-5-1)
+### [Film Progress]()
 ### [Showcase Materials]()
