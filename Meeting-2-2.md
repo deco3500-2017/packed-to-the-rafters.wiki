@@ -19,3 +19,42 @@ Meeting Notes:
         * Locations/Landmarks
 * Feedback from the InVision prototype will be implemented within the web app. 
 * Mockups will be done by next week (`20/09/2017`) and user testing will be completed by next Friday (`22/09/2017`)
+
+Contributions:
+
+## Coleen
+### Individual Contributions This Sprint:
+* Wireframes
+* Wiki documentation
+
+### Next Sprint:
+* Conducting user testing via InVision
+
+## Dom
+### Individual Contributions This Sprint:
+* Researched different studies relevant to our project
+
+### Next Sprint:
+* Working on the back end of the project
+
+## Chris
+### Individual Contributions This Sprint:
+* Wireframes
+* High fidelity mockups
+
+### Next Sprint:
+* Creating mock ups for the pages stated above
+
+## Kirstyn
+### Individual Contributions This Sprint:
+* Wireframes
+
+### Next Sprint:
+* Working on the back end of the project
+
+## Emily
+### Individual Contributions This Sprint:
+* Competitor research
+
+### Next Sprint:
+* Researching content to use within the app (event/location details)
