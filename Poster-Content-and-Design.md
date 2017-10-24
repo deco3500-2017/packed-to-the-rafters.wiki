@@ -1,17 +1,14 @@
 <h1> Content </h1>
-Will be updated by 23rd October
 <h3>What is TravelPack?</h3>
-Travel Pack is a social mobile and computing app that aims to bring together travellers from around the globe. Travel Pack provides users with a platform that allows them to discover various local events, wifi hotspots and other individuals touring the area. 
-
-<h3>Why use TravelPack?</h3>
-Travel pack aims to connect travellers with others who are doing the same as them. To do this, the concept is an application that not only tells travellers of the different events around the area but creates events for users and automatically invites people of similar interests together. The concept allows travellers to meet like-minded people while travelling, increasing the chance of creating quality travel buddies who would be interested in doing the same things. 
+Travel Pack is a social mobile and computing app that aims to bring together travelers from around the globe. Travel Pack provides users with a platform that allows them to discover various local events, Wi-Fi hotspots and other individuals touring the area. 
 
 <h3>How does it work?</h3>
-The app requires users to create a profile for themselves in which they specify their age and interests. The app then filters through all travelers in the area and creates events based on the common interests. It then automatically sends invites to the users and creates an event chat so the users can do further planning if necessary. The app takes all the hard work out of organizing tourist events and meeting friends while travelling. 
+The app requires users to create a profile for themselves in which they specify their age and interests. They are then taken to the Landing page which consists of the applications 3 main functions: ‘Wi-Fi’, ‘Popular Attraction’ and events you have create/are attending. Users are also able to access events near them by allow the geolocation to detect where they are and show them exactly where events are around them.
+Events are filtered by using tags that the users have associated to their interests in their profile. E.g. If a user were to use tags, #reading, #art, #creativity… then the app may recommend a place like GOMA Brisbane2 where these tags are relevant to the attraction.
 Users can also create an event themselves if they wanted to meet new people or do something fun at a specific location. Travel Pack additionally marks venues, restaurants and locations on the map with a built in star rating system for users to leave feedback. 
 
 <h3>Why TravelPack is different:</h3>
-Travel Pack differs from existing travel applications as it creates events for the users and personalities these events to user interests. Other applications exist that work towards the same goal of bringing people together during travelling and creating a travel community. An app that does this is called ‘Backpackr’ (backpacker.org). These other apps although require the users to organize their own meetups and manually look through the other user’s interests. 
+Travel Pack differs from existing travel applications as it recommends events for the users and their personalities by sorting through tags. Other applications exist that work towards the same goal of bringing people together during travelling and creating a travel community. An app that does this is called ‘Backpackr’ (backpacker.org). These other apps although require the users to organize their own meetups and manually look through the other user’s interests. 
 
 <h3>The creators:</h3>
 Chris Fuller: Content and Design
@@ -21,3 +18,6 @@ Domenico Poutanen: Back-end
 Emily Toniotti: Front-end, Research and Content. 
 
 <h1> Design </h1>
+We want to create a design that was consistent with the app colours so we have separated the poster with three clean rows. The focus of the the poster was to draw the eye to the phones in the middle because we are trying to showcase our app. 
+
+![poster](https://i.imgur.com/goDmDdP.png)
