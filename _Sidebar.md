@@ -15,7 +15,7 @@
 ### [Research Papers](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Research-Papers)
 ### [Base Wireframes](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Wireframes)
 ### [Mockups - First Iteration](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Initial-Mockups)
-### [Sprint 2 / Meeting 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-2-2)
+### [Sprint 2 / Meeting 2 + Contributions](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Sprint-2-,-Meeting-2-and-Contributions)
 
 ## Sprint 3
 `18/09`-`01/10`
