@@ -25,8 +25,8 @@ We want to create a design that was consistent with the app colours so we have s
 <h1> Brochure Design </h1>
 With the brochure design, we wanted something similar to the post as a smaller "take home poster". Colours and panelling match the poster design, creating consistency throughout our designs and application.
 
-Brochure Outside
-![Brochure Front](https://i.imgur.com/kZ46TSz.png)
+<p>Brochure Outside
+![Brochure Front](https://i.imgur.com/kZ46TSz.png)</p>
 
-Brochure Inside
-![Brochure Inside](https://i.imgur.com/caGKyQY.png)
+<p>Brochure Inside
+![Brochure Inside](https://i.imgur.com/caGKyQY.png)</p>
