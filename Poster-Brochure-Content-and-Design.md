@@ -17,10 +17,37 @@ Coleen McKay: Front-end, Back-end and Design
 Domenico Poutanen: Back-end
 Emily Toniotti: Front-end, Research and Content. 
 
-<h1> Poster Design </h1>
-We want to create a design that was consistent with the app colours so we have separated the poster with three clean rows. The focus of the the poster was to draw the eye to the phones in the middle because we are trying to showcase our app. 
+***
 
-![poster](https://i.imgur.com/goDmDdP.png)
+<h1> Poster Design </h1>
+
+## Wireframes
+
+Basic wireframes were made to grasp the general scope of the poster and the content blocks:
+
+![Wireframe](-)
+
+## First Iteration
+
+This poster was essentially just blocking out the wireframe with coloured panels and placeholder images, however the content was legitimate. We wanted to create a design that was consistent with the app colours so we have separated the poster with three clean rows.
+
+![First](https://i.imgur.com/cw52lkw.png)
+
+## Second Iteration
+
+For the second iteration, the focus of the the poster was to draw the attention to the phones in the middle of the page, as we want the main focus to be our app.
+
+![Second](https://i.imgur.com/goDmDdP.png)
+
+***
+
+## Third Iteration
+
+The third iteration was changed significantly. After feedback from Lorna, we decided to add in more specificity regarding the design process and the problem our application solves. The graphics and text were also altered and improved to make the poster more dynamic. 
+
+![Third](https://i.imgur.com/caARNPp.png)
+
+***
 
 <h1> Brochure Design </h1>
 With the brochure design, we wanted something similar to the post as a smaller "take home poster". Colours and panelling match the poster design, creating consistency throughout our designs and application.
@@ -33,3 +60,6 @@ Brochure Outside
 
 Brochure Inside
 ![Brochure Inside](https://i.imgur.com/caGKyQY.png)
+
+***
+
