@@ -10,7 +10,7 @@ While shooting the video every group member was present and took on various role
 * Dom - Interviewee, 1st Camera Operator (in Coleen’s piece-to-camera)
 * Emily - 1st Camera Operator (in Kirstyn’s piece-to-camera)
 * Kirstyn - Interviewee
-* Chris - Directing, 2nd Camera Operator (all 2nd angle shots of each piece to camera), 1st camera cutaway shots. 
+* Chris - Directing, 2nd Camera Operator (all 2nd angle shots of each piece-to-camera), 1st camera cutaway shots. 
 
 ## Post-production
 Post production was completed by Chris, this primarily took the form of editing, assets creation and close captioning. 
