@@ -38,5 +38,5 @@
 ### [Invision Prototype- User Testing 2](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Invision-Prototype---User-Testing-2)
 ### [Web Prototype Progress 3.0](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Web-Prototype-Progress-3.0)
 ### [Sprint 5 / Meeting 1](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Meeting-5-1)
-### [Film Progress]()
+### [Film Progress](https://github.com/deco3500-2017/packed-to-the-rafters/wiki/Film-Progress)
 ### [Showcase Materials]()
