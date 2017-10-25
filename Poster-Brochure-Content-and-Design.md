@@ -1,4 +1,4 @@
-<h1> Content </h1>
+<h1> Poster and Brochure Content </h1>
 <h3>What is TravelPack?</h3>
 Travel Pack is a social mobile and computing app that aims to bring together travelers from around the globe. Travel Pack provides users with a platform that allows them to discover various local events, Wi-Fi hotspots and other individuals touring the area. 
 
@@ -17,7 +17,15 @@ Coleen McKay: Front-end, Back-end and Design
 Domenico Poutanen: Back-end
 Emily Toniotti: Front-end, Research and Content. 
 
-<h1> Design </h1>
+<h1> Poster Design </h1>
 We want to create a design that was consistent with the app colours so we have separated the poster with three clean rows. The focus of the the poster was to draw the eye to the phones in the middle because we are trying to showcase our app. 
 
 ![poster](https://i.imgur.com/goDmDdP.png)
+
+<h1> Brochure Design </h1>
+With the brochure design, we wanted something similar to the post as a smaller "take home poster". Colours and panelling match the poster design, creating consistency throughout our designs and application.
+Brochure Outside
+![Brochure Front](https://i.imgur.com/kZ46TSz.png)
+
+Brochure Inside
+![Brochure Inside](https://i.imgur.com/caGKyQY.png)
